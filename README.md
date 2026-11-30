@@ -23,8 +23,6 @@ It covers how to get in, how we play, how crews and businesses work, and how to 
 | Run or join a crew | [Crews](crews/crew-guidelines.md) |
 | Open a ticket | [Tickets](support/tickets.md) |
 
-The full list of pages is in [SUMMARY.md](SUMMARY.md).
-
 ## About this guide
 
 This guide is the written reference for the city. If something here ever disagrees with an announcement from the staff team in Discord, the announcement wins and this guide will be updated.
