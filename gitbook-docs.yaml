@@ -6,6 +6,7 @@ site:
       key: tb2la
       title: The Bay 2 LA
       path: tb2la
+      default: true
       children:
         - type: space
           key: tb2la-guide
