@@ -1,8 +1,6 @@
 ---
 description: Your guide to The Bay 2 LA, the story-first roleplay city from the Bay down to Los Angeles.
 icon: house
-cover: .gitbook/assets/tb2la-banner.png
-coverY: 0
 ---
 
 # The Bay 2 LA: Player Guide
