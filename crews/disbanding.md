@@ -1,3 +1,8 @@
+---
+description: Ending a crew or handing over leadership well.
+icon: door-open
+---
+
 # Disbanding and succession
 
 Crews end, and leadership changes. Doing it well keeps the story good for everyone.

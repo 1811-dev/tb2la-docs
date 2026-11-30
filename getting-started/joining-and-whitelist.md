@@ -1,3 +1,8 @@
+---
+description: How to get into the city with instant verify or a whitelist application.
+icon: id-badge
+---
+
 # Joining and whitelist
 
 TB2LA is a whitelisted city. There are two ways to get access, depending on what you want to do.

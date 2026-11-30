@@ -1,3 +1,10 @@
+---
+description: How to reach the team privately with a ticket.
+icon: ticket
+cover: ../.gitbook/assets/tb2la-banner.png
+coverY: 0
+---
+
 # Tickets
 
 Tickets are how you reach the team privately. Open one from the dropdown in the ticket desk channel.

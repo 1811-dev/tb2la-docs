@@ -1,3 +1,8 @@
+---
+description: A few things to remember as you start your story.
+icon: star
+---
+
 # Final notes
 
 A few things to remember as you start your story in The Bay 2 LA.

@@ -1,3 +1,10 @@
+---
+description: The core rules of the city in plain language.
+icon: scale-balanced
+cover: ../.gitbook/assets/tb2la-banner.png
+coverY: 0
+---
+
 # Server rules
 
 These are the core rules of The Bay 2 LA. They are short on purpose. The idea behind each one matters more than the exact wording.

@@ -1,3 +1,8 @@
+---
+description: Plain definitions of the roleplay words you will hear in the city.
+icon: book-open
+---
+
 # Roleplay terms
 
 Short, plain-language definitions of the words you will hear in the city and in Discord.

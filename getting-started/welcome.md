@@ -1,3 +1,10 @@
+---
+description: What The Bay 2 LA is about and how to get the most out of it.
+icon: heart
+cover: ../.gitbook/assets/tb2la-banner.png
+coverY: 0
+---
+
 # Welcome to the city
 
 The Bay 2 LA is a roleplay city built around characters and stories. Nobody here is trying to "win" the server. The goal is to make the scene around you better for everyone in it.

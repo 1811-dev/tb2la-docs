@@ -1,3 +1,8 @@
+---
+description: What each Discord role means and what it unlocks.
+icon: tags
+---
+
 # Discord roles
 
 Roles tell you who someone is and what they can see. Here is how they are grouped.

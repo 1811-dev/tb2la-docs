@@ -1,3 +1,8 @@
+---
+description: How player businesses work in the city.
+icon: shop
+---
+
 # Businesses
 
 Businesses are the heart of civilian life in the city. They give players places to meet, work and make stories.

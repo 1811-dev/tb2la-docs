@@ -1,3 +1,8 @@
+---
+description: Quick answers to the questions new residents ask most.
+icon: circle-question
+---
+
 # FAQ
 
 **How do I join?**

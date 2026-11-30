@@ -1,3 +1,8 @@
+---
+description: How to grow a crew through story, not numbers.
+icon: book
+---
+
 # Crew stories and progression
 
 Crews grow through stories, not through numbers. This page describes how to build one worth remembering.

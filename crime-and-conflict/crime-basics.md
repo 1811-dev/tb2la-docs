@@ -1,3 +1,10 @@
+---
+description: How to run crime scenes that are good for everyone involved.
+icon: mask
+cover: ../.gitbook/assets/tb2la-banner.png
+coverY: 0
+---
+
 # Crime basics
 
 Crime is part of the story in TB2LA, as long as it is roleplay and not a shortcut. A good criminal scene has a reason, a build-up and room for everyone in it to react.

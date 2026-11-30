@@ -1,3 +1,8 @@
+---
+description: Starting conflicts well and living with the consequences.
+icon: burst
+---
+
 # Conflict and consequences
 
 Conflict creates stories, and consequences make the stories matter.

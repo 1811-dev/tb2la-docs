@@ -1,3 +1,8 @@
+---
+description: Who handles what and how enforcement works.
+icon: gavel
+---
+
 # Staff and enforcement
 
 ## Who handles what

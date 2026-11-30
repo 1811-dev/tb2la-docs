@@ -1,3 +1,8 @@
+---
+description: The whitelist, staff and content creator applications.
+icon: file-lines
+---
+
 # Applications
 
 Applications are sent from the applications channel using the dropdown menu.

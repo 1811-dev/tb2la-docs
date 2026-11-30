@@ -1,3 +1,10 @@
+---
+description: What staff expect from every crew, family and gang.
+icon: people-group
+cover: ../.gitbook/assets/tb2la-banner.png
+coverY: 0
+---
+
 # Crew guidelines
 
 A crew is a group of characters bound by a shared story: a family, a neighborhood, a business, a club or a gang. This page covers what staff expect from every crew in the city.

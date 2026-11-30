@@ -1,3 +1,10 @@
+---
+description: Public service and civilian jobs your character can hold.
+icon: briefcase
+cover: ../.gitbook/assets/tb2la-banner.png
+coverY: 0
+---
+
 # Jobs
 
 Jobs give your character a life outside of crime and add scenes for everyone around them.

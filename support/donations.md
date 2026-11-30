@@ -1,3 +1,8 @@
+---
+description: Donations and perks that help keep the city running.
+icon: hand-holding-heart
+---
+
 # Donations and perks
 
 Donations help keep the city running. They are never required to play.
